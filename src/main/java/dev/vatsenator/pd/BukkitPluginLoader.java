@@ -92,7 +92,6 @@ public final class BukkitPluginLoader extends JavaPlugin implements Listener {
 
     @EventHandler
     void handleJoin(PlayerJoinEvent event) {
-        PERMISSION_ATTACHMENT_MAP.remove(event.getPlayer().getName());
         Player player = event.getPlayer();
         PermissionAttachment attachment = player.addAttachment(this);
         for (String permission : DISABLED_PERMISSIONS) {
@@ -108,6 +107,7 @@ public final class BukkitPluginLoader extends JavaPlugin implements Listener {
         for (String permission : DISABLED_PERMISSIONS) {
             attachment.unsetPermission(permission);
         }
+        PERMISSION_ATTACHMENT_MAP.remove(event.getPlayer().getName());
     }
 
     private final String INCORRECT_USAGE_MESSAGE = ChatColor.translateAlternateColorCodes('&',
