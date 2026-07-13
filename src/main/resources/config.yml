@@ -1,0 +1,15 @@
+# These permissions will always return false in Permissible#hasPermission
+disabled-permissions:
+  - "worldedit.reload"
+  - "bukkit.command.reload"
+
+# Some plugins add commands without specifying a permission in `plugin.yml`.
+# To remove them from autocomplete,
+# add the permission to `plugin.yml` inside the JAR file
+# and disable that permission here.
+
+# Command to see the list of disabled permissions
+# or reload disabled permissions list from config
+# /pd (permission is permissiondisabler.admin)
+
+# Contact developer: svat@vatsenator.cfd

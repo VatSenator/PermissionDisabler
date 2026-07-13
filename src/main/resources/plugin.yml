@@ -1,0 +1,14 @@
+name: PermissionDisabler
+version: '${project.version}'
+main: dev.vatsenator.pd.BukkitPluginLoader
+api-version: '1.13'
+prefix: PermissionDisabler
+authors: [ VatSenator ]
+description: Completely disable the specified permissions on the server. hasPermission always returns false
+website: Description TODO
+
+commands:
+  pd:
+    description: PermissionDisabler Management Command
+    aliases: [ permission-disabler ]
+    permission: permissiondisabler.admin
